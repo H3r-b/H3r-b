@@ -1,27 +1,34 @@
 # 🐐 Herbert George
-**`AI/ML Engineer`**
+**`Final Year B.Tech CSE (AI & ML) | AI/ML Engineer`**
 
 ---
 
 ## About Me
-- 🎓 Final Year Computer Science with Specilication in AIML student at VIT-AP  
+- 🎓 Final-year B.Tech in Computer Science (Specialization in AI & ML)  
 - 📍 Based in Kerala, India  
-- 🤖 Interested in AI, Machine Learning, and Deep Learning  
-- 🏀 Basketball player & tech enthusiast  
-- 🚀 Building projects in AI, full-stack, and cloud  
+- 🤖 Passionate about Machine Learning, Deep Learning & AI systems  
+- 🧠 Interested in solving real-world problems using data-driven models  
+- 🏀 Basketball player with a disciplined and consistent mindset  
 
-I enjoy building real-world projects, learning new technologies, and constantly improving my skills to prepare for AI/ML roles.
+I focus on building impactful AI-driven projects, strengthening core ML concepts, and preparing for roles in Machine Learning and AI Engineering.
 
 ---
 
 ## Skill Stack
-[![My Skills](https://skillicons.dev/icons?i=python,typescript,nodejs,aws,docker,git,github,terraform,figma&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,aws,docker,git,github,typescript,nodejs&theme=light)](https://skillicons.dev)
 
-**Also comfortable with**:  
-- SQL (PostgreSQL, BigQuery)  
-- CI/CD pipelines  
-- Networking (VPC, IAM basics)  
-- Basic Machine Learning workflows  
+**Core Skills**
+- Machine Learning (Supervised & Unsupervised Learning)  
+- Deep Learning (Neural Networks, CNNs)  
+- Data Preprocessing & Feature Engineering  
+- Model Evaluation & Optimization  
+
+**Tools & Technologies**
+- Python, NumPy, Pandas  
+- Scikit-learn, TensorFlow, PyTorch  
+- SQL (PostgreSQL)  
+- Git, GitHub  
+- AWS (Basics), Docker (Basics)  
 
 ---
 
@@ -29,44 +36,40 @@ I enjoy building real-world projects, learning new technologies, and constantly 
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="#">
-        <img src="https://via.placeholder.com/300x200"
-             style="width:100%; height:200px; object-fit:cover;"/>
+        <img src="https://via.placeholder.com/400x220"
+             style="width:100%; height:220px; object-fit:cover;"/>
       </a>
       <br/>
-      <b>AI Fashion Platform (Nova)</b><br/>
-      <sub>AI-powered fashion recommendation system with personalization and sustainability focus.</sub><br/>
-      🔗 <a href="#">Repo</a>
+      <b>MFIDS – Multi-Faceted Intruder Detection System</b><br/>
+      <sub>Developed a real-time AI security system using face recognition and object detection for smart surveillance and access control.</sub><br/>
+      🔗 <a href="#">View Project</a>
       <br/>
-      <sub>Tags: AI, Deep Learning, Recommendation Systems</sub>
+      <sub>Tech: YOLO, OpenCV, Face Recognition, Python</sub>
     </td>
-    <td align="center" width="33%">
+
+    <td align="center" width="50%">
       <a href="#">
-        <img src="https://via.placeholder.com/300x200"
-             style="width:100%; height:200px; object-fit:cover;"/>
+        <img src="https://via.placeholder.com/400x220"
+             style="width:100%; height:220px; object-fit:cover;"/>
       </a>
       <br/>
-      <b>SceneSwap (Netflix Clone)</b><br/>
-      <sub>Full-stack movie browsing app with API integration and animations.</sub><br/>
-      🔗 <a href="#">Repo</a>
+      <b>AI Genome Editing using Reinforcement Learning</b><br/>
+      <sub>Built an RL-based system to optimize DNA sequences, simulating intelligent genome editing decisions.</sub><br/>
+      🔗 <a href="#">View Project</a>
       <br/>
-      <sub>Tags: Next.js, TypeScript, API, UI/UX</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="#">
-        <img src="https://via.placeholder.com/300x200"
-             style="width:100%; height:200px; object-fit:cover;"/>
-      </a>
-      <br/>
-      <b>Disease Detection ML Model</b><br/>
-      <sub>Hybrid deep learning model for detecting diseases from blood data.</sub><br/>
-      🔗 <a href="#">Repo</a>
-      <br/>
-      <sub>Tags: ML, Healthcare, Deep Learning</sub>
+      <sub>Tech: Reinforcement Learning, Stable-Baselines3, NumPy, Python</sub>
     </td>
   </tr>
 </table>
+
+---
+
+## What I'm Currently Working On
+- 📌 Improving IRL status
+- 📌 Building real-world AI/ML projects  
+- 📌 Preparing for interbiews 
 
 ---
 
@@ -76,12 +79,14 @@ I enjoy building real-world projects, learning new technologies, and constantly 
 ---
 
 ## Links
-- 🌐 **Portfolio** – (https://www.herbert-george.com)
-- 📧 **Contact** – (your email)
+- 🌐 Portfolio – https://www.herbert-george.com/
+- 📧 Email – (mailto:bussiness.herbertgeorge@gmail.com)
 
 <a href="https://www.linkedin.com/in/herbert-george-31b203183/" target="blank">
   <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
-<a href="#" target="blank">
-  <img src="https://skillicons.dev/icons?i=instagram" />
-</a>
+
+---
+
+<!-- Optional GIF (can remove if you want a more professional look) -->
+![gif](https://media.giphy.com/media/l3q2wJsC23ikJg9xe/giphy.gif)
