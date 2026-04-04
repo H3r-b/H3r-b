@@ -38,7 +38,7 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
   <tr>
     <td align="center" width="50%">
       <a href="#">
-        <img src=""
+        <img src="https://www.herbert-george.com/projpic/MFIDS.png"
              alt="MFIDS Project"
              style="width:100%; height:200px; object-fit:cover;"/>
       </a>
@@ -51,7 +51,7 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
     </td>
     <td align="center" width="50%">
       <a href="#">
-        <img src=""
+        <img src="https://www.herbert-george.com/projpic/genome.png"
              alt="Genome AI Project"
              style="width:100%; height:200px; object-fit:cover;"/>
       </a>
