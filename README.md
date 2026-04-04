@@ -86,4 +86,4 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
 ---
 
 <!-- Optional GIF (can remove if you want a more professional look) -->
-![gif]([https://media.giphy.com/media/l3q2wJsC23ikJg9xe/giphy.gif](https://www.herbert-george.com/Herb_Animation.gif))
+![gif]([https://www.herbert-george.com/Herb_Animation.gif])
