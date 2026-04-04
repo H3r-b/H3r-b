@@ -73,10 +73,6 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
 
 ---
 
-## Stats
-![Herbert's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=gruvbox)
-
----
 
 ## Links
 - 🌐 Portfolio – https://www.herbert-george.com/
