@@ -38,32 +38,32 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
   <tr>
     <td align="center" width="50%">
       <a href="#">
-        <img src="https://via.placeholder.com/400x220"
-             style="width:100%; height:220px; object-fit:cover;"/>
+        <img src=""
+             alt="MFIDS Project"
+             style="width:100%; height:200px; object-fit:cover;"/>
       </a>
       <br/>
       <b>MFIDS – Multi-Faceted Intruder Detection System</b><br/>
-      <sub>Developed a real-time AI security system using face recognition and object detection for smart surveillance and access control.</sub><br/>
-      🔗 <a href="#">View Project</a>
+      <sub>Developed a real-time AI security system using face recognition and object detection for smart surveillance.</sub><br/>
+      🔗 <a href="#">Repo</a>
       <br/>
-      <sub>Tech: YOLO, OpenCV, Face Recognition, Python</sub>
+      <sub>Tags: Computer Vision, YOLO, OpenCV, Face Recognition</sub>
     </td>
-
     <td align="center" width="50%">
       <a href="#">
-        <img src="https://via.placeholder.com/400x220"
-             style="width:100%; height:220px; object-fit:cover;"/>
+        <img src=""
+             alt="Genome AI Project"
+             style="width:100%; height:200px; object-fit:cover;"/>
       </a>
       <br/>
-      <b>AI Genome Editing using Reinforcement Learning</b><br/>
-      <sub>Built an RL-based system to optimize DNA sequences, simulating intelligent genome editing decisions.</sub><br/>
-      🔗 <a href="#">View Project</a>
+      <b>AI Genome Editing (Reinforcement Learning)</b><br/>
+      <sub>Built an RL-based system to optimize DNA sequences and simulate intelligent genome editing.</sub><br/>
+      🔗 <a href="#">Repo</a>
       <br/>
-      <sub>Tech: Reinforcement Learning, Stable-Baselines3, NumPy, Python</sub>
+      <sub>Tags: Reinforcement Learning, Bioinformatics, Stable-Baselines3</sub>
     </td>
   </tr>
 </table>
-
 ---
 
 ## What I'm Currently Working On
