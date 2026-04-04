@@ -64,12 +64,13 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
     </td>
   </tr>
 </table>
+
 ---
 
 ## What I'm Currently Working On
-- 📌 Improving IRL status
-- 📌 Building real-world AI/ML projects  
-- 📌 Preparing for interbiews 
+- 📌 Increasing IRL XP (grinding side quests + main storyline)  
+- 📌 Training models and myself (both need better accuracy)  
+- 📌 Waiting for life to return positive results (currently in training phase)  
 
 ---
 
@@ -85,4 +86,4 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
 ---
 
 <!-- Optional GIF (can remove if you want a more professional look) -->
-![gif](https://media.giphy.com/media/l3q2wJsC23ikJg9xe/giphy.gif)
+![gif]([https://media.giphy.com/media/l3q2wJsC23ikJg9xe/giphy.gif](https://www.herbert-george.com/Herb_Animation.gif))
