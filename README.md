@@ -8,7 +8,6 @@
 - 📍 Based in Kerala, India  
 - 🤖 Passionate about Machine Learning, Deep Learning & AI systems  
 - 🧠 Interested in solving real-world problems using data-driven models  
-- 🏀 Basketball player with a disciplined and consistent mindset  
 
 I focus on building impactful AI-driven projects, strengthening core ML concepts, and preparing for roles in Machine Learning and AI Engineering.
 
