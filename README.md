@@ -4,10 +4,10 @@
 ---
 
 ## About Me
-- 🎓 Final-year B.Tech in Computer Science (Specialization in AI & ML)  
-- 📍 Based in Kerala, India  
-- 🤖 Passionate about Machine Learning, Deep Learning & AI systems  
-- 🧠 Interested in solving real-world problems using data-driven models  
+- B.Tech Graduate in Computer Science (Specialization in AI & ML)  
+- Based in Kerala, India  
+- Passionate about Machine Learning, Deep Learning & AI systems  
+- Interested in solving real-world problems using data-driven models  
 
 I focus on building impactful AI-driven projects, strengthening core ML concepts, and preparing for roles in Machine Learning and AI Engineering.
 
@@ -67,9 +67,9 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
 ---
 
 ## What I'm Currently Working On
-- 📌 Increasing IRL XP (grinding side quests + main storyline)  
-- 📌 Training models and myself (both need better accuracy)  
-- 📌 Waiting for life to return positive results (currently in training phase)  
+- Increasing IRL XP (grinding side quests + main storyline)  
+- Training models and myself (both need better accuracy)  
+- Waiting for life to return positive results (currently in training phase)  
 
 ---
 
