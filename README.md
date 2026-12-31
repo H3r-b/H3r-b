@@ -12,6 +12,14 @@
   width="100%"
 />
 
+<sub>`MONITOR` The monitor scrolls through my latest public commits.</sub><br/>
+<sub>`WINDOW` The window shows day or night, with clouds and rain from Wayanad’s weather.</sub><br/>
+<sub>`CLOCK` The clock keeps my time and date, with Wayanad’s temperature.</sub><br/>
+<sub>`LAMP` The lamp lights up when night falls in Wayanad.</sub><br/>
+<sub>`ROOM` The room dims and brightens around local sunset and sunrise.</sub><br/>
+<sub>`PLANT` The plant grows through five stages every hour.</sub><br/>
+<sub>`CAT` The cat wanders, sits and naps in a random routine.</sub>
+
 <h1><code>HERBERT GEORGE</code></h1>
 
 <h3><code>B.TECH CSE (AI &amp; ML) · AI/ML ENGINEER</code></h3>
@@ -36,9 +44,9 @@
 ## ▚ 0x01 · ABOUT_ME
 
 > **`▸ QUEST LOG`**
-> I'm a Computer Science graduate specialising in Artificial Intelligence and Machine Learning. I enjoy building practical systems that combine intelligent software, experimentation and thoughtful product design.
+> I’m a Computer Science graduate specialising in Artificial Intelligence and Machine Learning. I build practical systems that bring together intelligent software, experimentation and thoughtful product design.
 >
-> My interests span machine learning, deep learning, reinforcement learning, computer vision, robotics and the engineering behind useful AI-powered applications. I also enjoy working across the creative and technical sides of development — from designing interfaces and editing media to building 3D models and experimenting with hardware.
+> My interests include machine learning, deep learning, reinforcement learning, computer vision, robotics and the engineering behind useful AI applications. I’m equally at home on the creative side, whether that means designing interfaces, editing media, building 3D models or experimenting with hardware.
 
 ```text
 ┌────────────────────────────────────────────────────────┐
@@ -48,10 +56,13 @@
 
 | `STAT` | `VALUE` |
 |:-------|:--------|
+| `CLASS` | AI/ML Engineer |
 | `EDU` | B.Tech in Computer Science and Engineering (AI & ML) |
 | `LOC` | Wayanad, Kerala, India |
 | `INT` | AI/ML · Deep Learning · Reinforcement Learning · Computer Vision · Robotics |
-| `GOAL` | Building useful AI systems and improving my engineering skills |
+| `CRAFT` | Interface Design · Media Editing · 3D Modelling · Hardware |
+| `ACTIVE QUEST` | DIAL, a custom macro pad with its own desktop software |
+| `GOAL` | Building useful AI systems and growing as an engineer |
 
 ---
 
