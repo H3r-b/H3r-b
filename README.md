@@ -1,115 +1,115 @@
-<p align="center">
-  <img src="https://pixel-room-kappa.vercel.app/api/room" width="100%" alt="Herbert's animated pixel-art room" />
-</p>
+<!--
+  HERBERT GEORGE — GitHub Profile README
+  Replace the room image URL below with your deployed Vercel SVG endpoint.
+-->
 
-<h1 align="center">🐐 Herbert George</h1>
+<div align="center">
 
-<p align="center">
-  <strong>B.Tech CSE (AI &amp; ML) | AI/ML Engineer</strong>
-</p>
+# Herbert George
 
-<p align="center">
-  <a href="https://www.herbert-george.com/">Portfolio</a> •
-  <a href="https://github.com/H3r-b">GitHub</a> •
-  <a href="https://www.linkedin.com/in/herbert-george-31b203183/">LinkedIn</a>
-</p>
+### B.Tech CSE (Artificial Intelligence & Machine Learning) · AI/ML Engineer
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-herbert--george.com-20232a?style=for-the-badge&logo=vercel&logoColor=white)](https://herbert-george.com)
+[![GitHub](https://img.shields.io/badge/GitHub-H3r--b-181717?style=for-the-badge&logo=github)](https://github.com/H3r-b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Herbert%20George-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/herbert-george-31b203183/)
+
+**Wayanad, Kerala, India**
+
+</div>
+
+---
+
+<!-- Replace this URL after deploying the animated room endpoint. -->
+<div align="center">
+  <img
+    src="https://pixel-room-kappa.vercel.app/api/room"
+    alt="Herbert's animated pixel-art developer room"
+    width="100%"
+  />
+</div>
 
 ---
 
 ## About Me
 
-- B.Tech Graduate in Computer Science (Specialization in AI &amp; ML)
-- Based in Kerala, India
-- Passionate about Machine Learning, Deep Learning &amp; AI systems
-- Interested in solving real-world problems using data-driven models
+I'm a Computer Science graduate specialising in Artificial Intelligence and Machine Learning. I enjoy building practical systems that combine intelligent software, experimentation and thoughtful product design.
 
-I focus on building impactful AI-driven projects, strengthening core ML concepts, and preparing for roles in Machine Learning and AI Engineering.
+My interests span machine learning, deep learning, reinforcement learning, computer vision, robotics and the engineering behind useful AI-powered applications. I also enjoy working across the creative and technical sides of development — from designing interfaces and editing media to building 3D models and experimenting with hardware.
 
----
+- 🎓 **Education:** B.Tech in Computer Science and Engineering (AI & ML)
+- 📍 **Based in:** Wayanad, Kerala, India
+- 🧠 **Interests:** AI/ML, Deep Learning, Reinforcement Learning, Computer Vision and Robotics
+- 🛠️ **Currently interested in:** Building useful AI systems and improving my engineering skills
 
-## Skill Stack
+## Technical & Creative Skills
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,aws,docker,git,github,typescript,nodejs&theme=light" alt="Technology skills" />
-  </a>
-</p>
+**Programming:** Python · Java · C · C++ · C# · JavaScript · PHP · SQL
 
-### Core Skills
+**AI & Machine Learning:** Machine Learning · Deep Learning · Reinforcement Learning · NLP · Computer Vision · XGBoost · PyTorch · TensorFlow · Scikit-learn
 
-- Machine Learning (Supervised &amp; Unsupervised Learning)
-- Deep Learning (Neural Networks, CNNs)
-- Data Preprocessing &amp; Feature Engineering
-- Model Evaluation &amp; Optimization
+**Web Development:** HTML5 · CSS3 · React.js · Node.js · ASP.NET
 
-### Tools &amp; Technologies
+**Robotics & Embedded Systems:** ROS 2 · MoveIt 2 · Arduino · Embedded Systems · Robotic Manipulation · Inverse Kinematics
 
-- Python, NumPy, Pandas
-- Scikit-learn, TensorFlow, PyTorch
-- SQL (PostgreSQL)
-- Git, GitHub
-- AWS (Basics), Docker (Basics)
+**Frameworks & Application Development:** .NET · WPF · Windows Forms · JavaFX · Godot
 
----
+**Developer Tools:** Git · GitHub · Visual Studio · Visual Studio Code · PowerShell · Arduino IDE
 
-## Projects — Showcase
+**Cloud & Deployment:** AWS · Vercel · GitHub Releases
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="#">
-        <img src="https://www.herbert-george.com/projpic/MFIDS.png"
-             alt="MFIDS Project"
-             width="100%" />
-      </a>
-      <br />
-      <strong>MFIDS – Multi-Faceted Intruder Detection System</strong>
-      <br />
-      <sub>Developed a real-time AI security system using face recognition and object detection for smart surveillance.</sub>
-      <br />
-      🔗 <a href="#">Repo</a>
-      <br />
-      <sub>Tags: Computer Vision, YOLO, OpenCV, Face Recognition</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="#">
-        <img src="https://www.herbert-george.com/projpic/genome.png"
-             alt="Genome AI Project"
-             width="100%" />
-      </a>
-      <br />
-      <strong>AI Genome Editing (Reinforcement Learning)</strong>
-      <br />
-      <sub>Built an RL-based system to optimize DNA sequences and simulate intelligent genome editing.</sub>
-      <br />
-      🔗 <a href="#">Repo</a>
-      <br />
-      <sub>Tags: Reinforcement Learning, Bioinformatics, Stable-Baselines3</sub>
-    </td>
-  </tr>
-</table>
+**3D Design & CAD:** Autodesk Fusion 360 · Onshape · 3D Modelling · CAD Design · Parametric Modelling · 3D Rendering · 3D Printing
+
+**UI/UX & Product Design:** Figma · Wireframing · Prototyping · User Interface Design · User Experience Design
+
+**Photography & Image Editing:** Adobe Lightroom · Photo Editing · Image Processing · Colour Correction · Colour Grading
+
+**Video Production:** Video Editing · Video Production · Visual Storytelling
+
+**Audio & Music Production:** FL Studio · Music Production · Audio Editing · Sound Design · Audio Mixing
+
+**Productivity & Documentation:** Microsoft Excel · Microsoft Word · Microsoft PowerPoint · Technical Documentation · Presentation Design
+
+## Selected Projects
+
+### CRISPR Guide RNA Optimisation
+Explored reinforcement-learning-based guide RNA optimisation using DNABERT embeddings and a CRISPR editing workflow. Experimented with PPO and a QPSO + REINFORCE approach to investigate guide selection and off-target considerations.
+
+**Focus:** Reinforcement Learning · Bioinformatics · DNABERT · Python
+
+### Malnutrition Screening System
+Developed a computer-vision-based screening workflow using facial landmarks and an XGBoost model, with a React interface and Python backend.
+
+**Focus:** Computer Vision · MediaPipe · XGBoost · React · Python
+
+### IGOR — 3-DOF Robotic Arm
+Collaborated on a three-degree-of-freedom robotic arm project involving ROS 2, computer vision and chess-related interaction.
+
+**Focus:** Robotics · ROS 2 · Computer Vision · MoveIt 2
+
+### DIAL — Custom Macro Pad & Desktop Software
+Building a custom macro-pad ecosystem with an Arduino-based controller and a Windows desktop application for configurable keys, rotary-encoder actions and operating modes.
+
+**Focus:** C# · .NET · WPF · Arduino · Embedded Systems
+
+### VisionVoice
+A computer-vision accessibility project combining object detection with text-to-speech output.
+
+**Focus:** YOLOv5 · Python · gTTS · Computer Vision
 
 ---
 
-## What I'm Currently Working On
+## Beyond the Code
 
-- Increasing IRL XP (grinding side quests + main storyline)
-- Training models and myself (both need better accuracy)
-- Waiting for life to return positive results (currently in training phase)
+Outside AI and software development, I enjoy PC building, hardware tinkering, 3D/CAD design, photography, video editing and music production. I like understanding how things work, taking them apart, and building something of my own.
 
 ---
 
-## Links
+<div align="center">
 
-- 🌐 Portfolio – [www.herbert-george.com](https://www.herbert-george.com/)
-- 📧 Email – [bussiness.herbertgeorge@gmail.com](mailto:bussiness.herbertgeorge@gmail.com)
+### Find me around the internet
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/herbert-george-31b203183/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-</p>
+[Portfolio](https://herbert-george.com) ·
+[GitHub](https://github.com/H3r-b) ·
+[LinkedIn](https://www.linkedin.com/in/herbert-george-31b203183/)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/H3r-b/Portfolio/main/public/Herb_Animation.gif" alt="Pixel animation" />
-</p>
+</div>
