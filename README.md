@@ -1,37 +1,58 @@
-# 🐐 Herbert George
-**`Final Year B.Tech CSE (AI & ML) | AI/ML Engineer`**
+<p align="center">
+  <img src="https://pixel-room-kappa.vercel.app/api/room" width="100%" alt="Herbert's animated pixel-art room" />
+</p>
+
+<h1 align="center">🐐 Herbert George</h1>
+
+<p align="center">
+  <strong>B.Tech CSE (AI &amp; ML) | AI/ML Engineer</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.herbert-george.com/">Portfolio</a> •
+  <a href="https://github.com/H3r-b">GitHub</a> •
+  <a href="https://www.linkedin.com/in/herbert-george-31b203183/">LinkedIn</a>
+</p>
 
 ---
 
 ## About Me
-- B.Tech Graduate in Computer Science (Specialization in AI & ML)  
-- Based in Kerala, India  
-- Passionate about Machine Learning, Deep Learning & AI systems  
-- Interested in solving real-world problems using data-driven models  
+
+- B.Tech Graduate in Computer Science (Specialization in AI &amp; ML)
+- Based in Kerala, India
+- Passionate about Machine Learning, Deep Learning &amp; AI systems
+- Interested in solving real-world problems using data-driven models
 
 I focus on building impactful AI-driven projects, strengthening core ML concepts, and preparing for roles in Machine Learning and AI Engineering.
 
 ---
 
 ## Skill Stack
-[![My Skills](https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,aws,docker,git,github,typescript,nodejs&theme=light)](https://skillicons.dev)
 
-**Core Skills**
-- Machine Learning (Supervised & Unsupervised Learning)  
-- Deep Learning (Neural Networks, CNNs)  
-- Data Preprocessing & Feature Engineering  
-- Model Evaluation & Optimization  
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,aws,docker,git,github,typescript,nodejs&theme=light" alt="Technology skills" />
+  </a>
+</p>
 
-**Tools & Technologies**
-- Python, NumPy, Pandas  
-- Scikit-learn, TensorFlow, PyTorch  
-- SQL (PostgreSQL)  
-- Git, GitHub  
-- AWS (Basics), Docker (Basics)  
+### Core Skills
+
+- Machine Learning (Supervised &amp; Unsupervised Learning)
+- Deep Learning (Neural Networks, CNNs)
+- Data Preprocessing &amp; Feature Engineering
+- Model Evaluation &amp; Optimization
+
+### Tools &amp; Technologies
+
+- Python, NumPy, Pandas
+- Scikit-learn, TensorFlow, PyTorch
+- SQL (PostgreSQL)
+- Git, GitHub
+- AWS (Basics), Docker (Basics)
 
 ---
 
-## Projects - Showcase
+## Projects — Showcase
 
 <table>
   <tr>
@@ -39,26 +60,30 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
       <a href="#">
         <img src="https://www.herbert-george.com/projpic/MFIDS.png"
              alt="MFIDS Project"
-             style="width:100%; height:200px; object-fit:cover;"/>
+             width="100%" />
       </a>
-      <br/>
-      <b>MFIDS – Multi-Faceted Intruder Detection System</b><br/>
-      <sub>Developed a real-time AI security system using face recognition and object detection for smart surveillance.</sub><br/>
+      <br />
+      <strong>MFIDS – Multi-Faceted Intruder Detection System</strong>
+      <br />
+      <sub>Developed a real-time AI security system using face recognition and object detection for smart surveillance.</sub>
+      <br />
       🔗 <a href="#">Repo</a>
-      <br/>
+      <br />
       <sub>Tags: Computer Vision, YOLO, OpenCV, Face Recognition</sub>
     </td>
     <td align="center" width="50%">
       <a href="#">
         <img src="https://www.herbert-george.com/projpic/genome.png"
              alt="Genome AI Project"
-             style="width:100%; height:200px; object-fit:cover;"/>
+             width="100%" />
       </a>
-      <br/>
-      <b>AI Genome Editing (Reinforcement Learning)</b><br/>
-      <sub>Built an RL-based system to optimize DNA sequences and simulate intelligent genome editing.</sub><br/>
+      <br />
+      <strong>AI Genome Editing (Reinforcement Learning)</strong>
+      <br />
+      <sub>Built an RL-based system to optimize DNA sequences and simulate intelligent genome editing.</sub>
+      <br />
       🔗 <a href="#">Repo</a>
-      <br/>
+      <br />
       <sub>Tags: Reinforcement Learning, Bioinformatics, Stable-Baselines3</sub>
     </td>
   </tr>
@@ -67,22 +92,24 @@ I focus on building impactful AI-driven projects, strengthening core ML concepts
 ---
 
 ## What I'm Currently Working On
-- Increasing IRL XP (grinding side quests + main storyline)  
-- Training models and myself (both need better accuracy)  
-- Waiting for life to return positive results (currently in training phase)  
+
+- Increasing IRL XP (grinding side quests + main storyline)
+- Training models and myself (both need better accuracy)
+- Waiting for life to return positive results (currently in training phase)
 
 ---
-
 
 ## Links
-- 🌐 Portfolio – https://www.herbert-george.com/
-- 📧 Email – (mailto:bussiness.herbertgeorge@gmail.com)
 
-<a href="https://www.linkedin.com/in/herbert-george-31b203183/" target="blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
+- 🌐 Portfolio – [www.herbert-george.com](https://www.herbert-george.com/)
+- 📧 Email – [bussiness.herbertgeorge@gmail.com](mailto:bussiness.herbertgeorge@gmail.com)
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/herbert-george-31b203183/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+</p>
 
-<!-- Optional GIF (can remove if you want a more professional look) -->
-![gif](https://raw.githubusercontent.com/H3r-b/Portfolio/main/public/Herb_Animation.gif)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/H3r-b/Portfolio/main/public/Herb_Animation.gif" alt="Pixel animation" />
+</p>
